@@ -938,6 +938,22 @@ input, select, textarea {
 					background-color: rgba(255, 255, 255, 0.175);
 				}
 
+		/* Email and phone: text links, not round icon buttons */
+			ul.icons li a.contact-link {
+				border-radius: 0;
+				box-shadow: none;
+				display: inline;
+				height: auto;
+				line-height: inherit;
+				text-align: left;
+				width: auto;
+			}
+
+				ul.icons li a.contact-link:hover,
+				ul.icons li a.contact-link:active {
+					background-color: transparent;
+				}
+
 /* Table */
 
 	.table-wrapper {
