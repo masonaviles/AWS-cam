@@ -720,6 +720,16 @@ input, select, textarea {
 
 		}
 
+		/* Photo of a person: no dark overlay */
+			.image.photo:before,
+			.image.photo:after {
+				display: none;
+			}
+
+			.image.photo img {
+				height: auto;
+			}
+
 /* List */
 
 	ol {
